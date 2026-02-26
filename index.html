@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>のり | Portfolio & Products</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/profile.jpg">
+    <link rel="apple-touch-icon" href="images/profile.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob top-left"></div>
+        <div class="blob bottom-right"></div>
+        <div class="blob center"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">のり</h1>
+            <nav class="nav">
+                <a href="#works" class="nav-link">Works</a>
+                <a href="#links" class="nav-link">Links</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-in">
+                    <p class="hero-subtitle">Community Manager & Developer</p>
+                    <h1 class="hero-title">「めんどくさい」を、<br>技術の力で「楽しい」に変える。</h1>
+                    <p class="hero-description">
+                        のりです。コミュニティ運営のなかで生まれる小さな課題を、<br class="desktop-only">
+                        ツールや拡張機能の力でやさしく解決しています。<br>
+                        誰かの「ありがとう」に繋がるような、使いやすくてあたたかいプロダクトを。
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#works" class="btn btn-primary">作品を見る</a>
+                        <a href="https://x.com/nori_ynt1103" target="_blank" class="btn btn-secondary">X (Twitter)
+                            で連絡する</a>
+                    </div>
+                </div>
+                <!-- キャラクター画像を配置 -->
+                <div class="hero-image fade-in" style="transition-delay: 0.2s;">
+                    <figure class="avatar-wrapper">
+                        <img src="images/profile.jpg" alt="のり" class="avatar-img">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="works section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Selected Works</h2>
+                    <p class="section-subtitle">これまで開発したツール・拡張機能をご紹介します</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Audio Transcriber -->
+                    <article class="project-card glass-panel fade-in">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/1999/05/बंध" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                <line x1="12" y1="19" x2="12" y2="22"></line>
+                            </svg>
+                        </div>
+                        <h3 class="project-title">Audio Transcriber</h3>
+                        <div class="project-tags">
+                            <span class="tag">Chrome Extension</span>
+                            <span class="tag">Gemini API</span>
+                        </div>
+                        <p class="project-desc">
+                            Stand.fmやVoicyなどの音声ファイルを、最新のGemini
+                            APIを活用して高精度で自動文字起こしするChrome拡張機能。長時間の音声もブラウザ上のサイドパネルで手軽にテキスト化できます。
+                        </p>
+                        <a href="https://note.com/nori_ynt1103/n/n446295155769?sub_rt=share_sb" target="_blank"
+                            class="project-link">詳細を見る &rarr;</a>
+                    </article>
+
+                    <!-- Project 2: Discord 朝活Bot「oni」 -->
+                    <article class="project-card glass-panel fade-in" style="transition-delay: 0.1s;">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="project-title">Discord 朝活Bot「oni」</h3>
+                        <div class="project-tags">
+                            <span class="tag">Discord Bot</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <p class="project-desc">
+                            コミュニティの朝活を促進するため、毎日決まった時間（朝6:00）に特定のロールへメンションを飛ばし、挨拶メッセージを自動送信するDiscord専用Bot。
+                        </p>
+                        <a href="#" class="project-link">詳細を見る &rarr;</a>
+                    </article>
+
+                    <!-- Project 3: Discord Text Decorator -->
+                    <article class="project-card glass-panel fade-in" style="transition-delay: 0.2s;">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="project-title">Discord Text Decorator</h3>
+                        <div class="project-tags">
+                            <span class="tag">Chrome Extension</span>
+                            <span class="tag">Productivity</span>
+                        </div>
+                        <p class="project-desc">
+                            ブラウザ版Discordでのテキスト入力時に、見出しや太字などのMarkdown装飾をリッチテキスト化し、Enterキー単体での改行を可能にする作業効率化ツール。
+                        </p>
+                        <div style="display: flex; gap: 16px; margin-top: auto; position: relative; z-index: 1;">
+                            <a href="https://note.com/nori_ynt1103/n/nc293284fbe2c?sub_rt=share_sb" target="_blank"
+                                class="project-link" style="margin-top: 0;">ツール版 &rarr;</a>
+                            <a href="https://note.com/nori_ynt1103/n/n3a9dda476b9e?sub_rt=share_sb" target="_blank"
+                                class="project-link" style="margin-top: 0;">Chrome拡張機能版 &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Discord 発信通知Bot -->
+                    <article class="project-card glass-panel fade-in">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                            </svg>
+                        </div>
+                        <h3 class="project-title">自動発信通知Bot</h3>
+                        <div class="project-tags">
+                            <span class="tag">Discord webhook</span>
+                            <span class="tag">RSS / API</span>
+                        </div>
+                        <p class="project-desc">
+                            X、Threads、stand.fm、Spotify、Voicyなど、各種SNS・音声メディアでの新規投稿を自動で検知し、Discordの特定チャンネルへまとめて通知する統合管理Bot。
+                        </p>
+                        <a href="#" class="project-link">詳細を見る &rarr;</a>
+                    </article>
+
+                    <!-- Project 5: Threads リプライ生成機能 -->
+                    <article class="project-card glass-panel fade-in" style="transition-delay: 0.1s;">
+                        <div class="project-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="project-title">Threads リプライ生成AI</h3>
+                        <div class="project-tags">
+                            <span class="tag">Chrome Extension</span>
+                            <span class="tag">Gemini API</span>
+                        </div>
+                        <p class="project-desc">
+                            自分の「文体・トーン」を設定しておくだけで、Threadsの投稿に対して「その人らしい」リプライ案や引用ポスト案を複数パターン自動生成するサイドパネル完結型ツール。
+                        </p>
+                        <a href="#" class="project-link">詳細を見る &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Official Links Section -->
+        <section id="links" class="links section" style="background: rgba(255,255,255,0.4);">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Official Links</h2>
+                    <p class="section-subtitle">各メディアでの発信や公式リンク集です</p>
+                </div>
+
+                <div class="links-container fade-in">
+                    <!-- SNS & Blogs -->
+                    <h3 class="link-category-title">SNS & Text</h3>
+                    <div class="link-grid">
+                        <a href="https://x.com/nori_ynt1103" target="_blank" class="link-card glass-panel">
+                            <span class="link-title">X (旧Twitter)</span>
+                        </a>
+                        <a href="https://www.threads.net/@nori.online_hisyo?igshid=NTc4MTIwNjQ2YQ==" target="_blank"
+                            class="link-card glass-panel">
+                            <span class="link-title">Threads</span>
+                        </a>
+                        <a href="https://note.com/nori_ynt1103" target="_blank" class="link-card glass-panel">
+                            <span class="link-title">note</span>
+                        </a>
+                        <a href="https://nori-cm.com/p/r/Cckw99zm" target="_blank" class="link-card glass-panel">
+                            <span class="link-title">公式メルマガ</span>
+                        </a>
+                    </div>
+
+                    <h3 class="link-category-title">Podcast & Radio</h3>
+                    <div class="link-grid">
+                        <a href="https://stand.fm/channels/5fd8b1a83147b7f138536f78" target="_blank"
+                            class="link-card glass-panel">
+                            <span class="link-title">スタエフ</span>
+                        </a>
+                        <a href="https://r.voicy.jp/ByKoM4eE9nx" target="_blank" class="link-card glass-panel">
+                            <span class="link-title">Voicy</span>
+                        </a>
+                        <a href="https://open.spotify.com/show/4DW4bAE8uGWlvaljyq8Qz9" target="_blank"
+                            class="link-card glass-panel">
+                            <span class="link-title">Spotify</span>
+                        </a>
+                        <a href="https://podcasts.apple.com/jp/podcast/のりの成長ラジオ-3児パパフリーランスのリアルを発信/id1750200057"
+                            target="_blank" class="link-card glass-panel">
+                            <span class="link-title">Apple Podcast</span>
+                        </a>
+                        <a href="https://music.amazon.co.jp/podcasts/5d91be53-a6aa-4d27-b85d-1ceb566cff0f/のりラジ📻"
+                            target="_blank" class="link-card glass-panel">
+                            <span class="link-title">Amazon Music</span>
+                        </a>
+                        <a href="https://youtube.com/channel/UClcFM2y5EfdMc3CAAd6nfgA?si=zm7xRLuX4-AkvxOI"
+                            target="_blank" class="link-card glass-panel">
+                            <span class="link-title">YouTube Podcast</span>
+                        </a>
+                    </div>
+
+                    <h3 class="link-category-title">Other Media</h3>
+                    <div class="link-grid">
+                        <a href="https://youtu.be/3FV-K240tro?feature=shared" target="_blank"
+                            class="link-card glass-panel">
+                            <span class="link-title">インタビュー動画 (YouTube)</span>
+                        </a>
+                        <a href="https://nori-crypto.jp/portofolio/" target="_blank" class="link-card glass-panel">
+                            <span class="link-title">ポートフォリオ (Web3実績等)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">のり</div>
+                <div class="footer-socials">
+                    <p class="footer-contact-text"
+                        style="font-size: 14px; color: var(--color-text-muted); text-align: right; margin-right: 8px;">
+                        開発・その他ご連絡は<br class="desktop-none">XのDMからお気軽にご相談ください！</p>
+                    <a href="https://x.com/nori_ynt1103" target="_blank" class="btn-secondary-small"
+                        style="display: inline-flex; align-items: center; justify-content: center; padding: 10px 20px; border-radius: 100px; font-weight: 600; font-size: 14px; background: var(--color-glass-bg); border: 1px solid var(--color-accent); color: var(--color-accent-dark); text-decoration: none; transition: var(--transition-smooth);">X
+                        (Twitter) のDMへ</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 のり. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
